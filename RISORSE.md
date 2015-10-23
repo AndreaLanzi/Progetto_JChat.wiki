@@ -1,5 +1,4 @@
 RISORSE UMANE
-- Andrea Lanzi e Vittorio Larovere: programma di comunicazione tra due elementi
-- Beggio Luca e Mariani Massimo: programma di comunicazione tra tanti elementi con uno principale
+Quattro componenti di gruppo: Larovere Vittorio, Lanzi Andrea, Mariano Massimo, Beggio Luca
 RISORSE MATERIALI
-- NetBeans v8.0.2
+NetBeans v8.0.2
