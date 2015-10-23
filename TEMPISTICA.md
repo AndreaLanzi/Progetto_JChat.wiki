@@ -1,0 +1,2 @@
+- Comunicazione tra due persone completata il giorno stesso della commissione del progetto;
+- 23/10/15 comunicazione di più persone con uno principale in revisione per problema con lettura file
